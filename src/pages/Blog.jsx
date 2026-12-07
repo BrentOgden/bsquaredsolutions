@@ -52,6 +52,13 @@ function Parallax({ speed, axis, respectPRM = true, className = "", children }) 
 /* ── Posts (sample) ─────────────────────────────────────────────────── */
 const posts = [
   {
+    "slug": "online-appointment-booking-for-service-businesses",
+    "title": "Online Appointment Booking: When Should Your Website Confirm a Time?",
+    "date": "December 7, 2026",
+    "excerpt": "Choose between instant booking and appointment requests. Map staff, travel time, and cancellations before adding a scheduling tool to your website.",
+    "image": "https://images.pexels.com/photos/28353121/pexels-photo-28353121.jpeg"
+  },
+  {
     "slug": "website-estimate-calculator",
     "title": "Does Your Service Business Need a Website Estimate Calculator?",
     "date": "November 23, 2026",
